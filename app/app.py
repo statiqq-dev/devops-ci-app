@@ -8,7 +8,7 @@ app = Flask(__name__)
 @app.get("/health")
 def health():
     """Проверяет доступность приложения."""
-    return jsonify(status="unhealthy")
+    return jsonify(status="ok")
 
 
 @app.get("/")
