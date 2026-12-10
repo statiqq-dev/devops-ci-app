@@ -14,4 +14,4 @@ def health():
 @app.get("/")
 def index():
     """Возвращает имя и версию приложения."""
-    return jsonify(service="devops-ci-app", version="1.1.0-stropus", status="running")
+    return jsonify(service="devops-ci-app", version="1.0.0", status="running")
